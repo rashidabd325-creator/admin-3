@@ -1,0 +1,25 @@
+{
+  "name": "Islamic Research Center",
+  "short_name": "IRC",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1B5E20",
+  "theme_color": "#4CAF50",
+  "description": "Researching Islam, Inspiring Lives — দোয়া, নামাজ, ইসলামিক রিসোর্স একসাথে",
+  "icons": [
+    {
+      "src": "assets/img/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "lang": "bn",
+  "orientation": "portrait",
+  "scope": "/",
+  "categories": ["education", "religion", "islam", "productivity"]
+}
